@@ -1,4 +1,3 @@
-/// A meal category from TheMealDB `categories.php` endpoint.
 class Category {
   const Category({
     required this.id,
@@ -21,7 +20,6 @@ class Category {
     );
   }
 
-  /// The description without the `[1]` style Wikipedia references.
   String get cleanDescription =>
       description.replaceAll(RegExp(r'\[\d+\]'), '').trim();
 }

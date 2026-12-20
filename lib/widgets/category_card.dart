@@ -3,7 +3,6 @@ import 'package:material_ui/material_ui.dart';
 import 'package:meal_recipes/models/category.dart';
 import 'package:meal_recipes/widgets/network_thumbnail.dart';
 
-/// Card with the image, name and short description of one category.
 class CategoryCard extends StatelessWidget {
   const CategoryCard({super.key, required this.category, required this.onTap});
 

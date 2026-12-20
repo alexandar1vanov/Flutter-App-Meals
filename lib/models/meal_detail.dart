@@ -1,7 +1,6 @@
 import 'package:meal_recipes/models/ingredient.dart';
 import 'package:meal_recipes/models/meal_summary.dart';
 
-/// A full recipe, as returned by `lookup.php`, `search.php` and `random.php`.
 class MealDetail {
   const MealDetail({
     required this.id,
@@ -23,12 +22,9 @@ class MealDetail {
   final String thumbnailUrl;
   final List<Ingredient> ingredients;
 
-  /// The YouTube video link, or null when the recipe has none.
   final String? youtubeUrl;
   final List<String> tags;
 
-  /// TheMealDB stores up to 20 ingredients in flat fields
-  /// `strIngredient1..20` and `strMeasure1..20`; empty ones are skipped.
   factory MealDetail.fromJson(Map<String, dynamic> json) {
     final ingredients = <Ingredient>[];
     for (var i = 1; i <= 20; i++) {
@@ -58,10 +54,6 @@ class MealDetail {
     );
   }
 
-  /// The instructions split into non-empty steps (one per line).
-  ///
-  /// Lines that hold only a step label such as "STEP 1" or "1." are dropped,
-  /// because the screen numbers the steps itself.
   List<String> get instructionSteps => instructions
       .split(RegExp(r'\r?\n'))
       .map((line) => line.trim())

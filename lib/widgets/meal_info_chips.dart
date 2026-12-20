@@ -2,7 +2,6 @@ import 'package:material_ui/material_ui.dart';
 
 import 'package:meal_recipes/models/meal_detail.dart';
 
-/// Chips with the category, cuisine (area) and tags of a recipe.
 class MealInfoChips extends StatelessWidget {
   const MealInfoChips({super.key, required this.meal});
 

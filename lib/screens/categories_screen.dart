@@ -8,7 +8,6 @@ import 'package:meal_recipes/widgets/random_meal_button.dart';
 import 'package:meal_recipes/widgets/search_field.dart';
 import 'package:meal_recipes/widgets/status_views.dart';
 
-/// Home screen: every meal category as a card, with a search box.
 class CategoriesScreen extends StatefulWidget {
   const CategoriesScreen({super.key, required this.api});
 
@@ -35,12 +34,9 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
     });
     try {
       await future;
-    } catch (_) {
-      // The FutureBuilder shows the error.
-    }
+    } catch (_) {}
   }
 
-  /// Categories whose name contains the search text (case ignored).
   List<Category> _filter(List<Category> categories) {
     final query = _query.trim().toLowerCase();
     if (query.isEmpty) return categories;

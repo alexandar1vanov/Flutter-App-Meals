@@ -83,7 +83,6 @@ void main() {
       fake.requests.last.toString(),
       'https://www.themealdb.com/api/json/v1/1/search.php?s=salmon',
     );
-    // "Salmon Pie" also matches, but it is not a Seafood meal.
     expect(find.byType(MealGridTile), findsOneWidget);
     expect(find.text('Baked Salmon'), findsOneWidget);
     expect(find.text('Salmon Pie'), findsNothing);

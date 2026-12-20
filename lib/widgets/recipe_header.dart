@@ -2,7 +2,6 @@ import 'package:material_ui/material_ui.dart';
 
 import 'package:meal_recipes/widgets/network_thumbnail.dart';
 
-/// Collapsing app bar with the meal image and name.
 class RecipeHeader extends StatelessWidget {
   const RecipeHeader({
     super.key,
@@ -17,7 +16,6 @@ class RecipeHeader extends StatelessWidget {
   final String name;
   final String imageUrl;
 
-  /// Optional label above the name, e.g. "Рецепт на денот".
   final String? badge;
   final List<Widget> actions;
 

@@ -1,7 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-/// A network image that shows a placeholder while it loads and an icon when
-/// it fails, so a broken link never breaks the layout.
 class NetworkThumbnail extends StatelessWidget {
   const NetworkThumbnail({
     super.key,

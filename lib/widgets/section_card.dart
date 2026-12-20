@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-/// A card with an icon and a title on top, used for the recipe sections.
 class SectionCard extends StatelessWidget {
   const SectionCard({
     super.key,

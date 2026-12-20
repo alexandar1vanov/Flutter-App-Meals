@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-/// A rounded search box with a clear button.
 class SearchField extends StatefulWidget {
   const SearchField({
     super.key,

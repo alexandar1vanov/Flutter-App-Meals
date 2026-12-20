@@ -3,7 +3,6 @@ import 'package:material_ui/material_ui.dart';
 import 'package:meal_recipes/models/meal_summary.dart';
 import 'package:meal_recipes/widgets/network_thumbnail.dart';
 
-/// Grid tile with the image and name of one meal.
 class MealGridTile extends StatelessWidget {
   const MealGridTile({super.key, required this.meal, required this.onTap});
 

@@ -3,13 +3,11 @@ import 'package:url_launcher/url_launcher.dart';
 
 import 'package:meal_recipes/widgets/network_thumbnail.dart';
 
-/// Video preview that opens the recipe's YouTube link.
 class YoutubeLinkCard extends StatelessWidget {
   const YoutubeLinkCard({super.key, required this.url});
 
   final String url;
 
-  /// The video id from a `youtube.com/watch?v=` or `youtu.be/` link.
   static String? videoId(String url) {
     final uri = Uri.tryParse(url);
     if (uri == null) return null;

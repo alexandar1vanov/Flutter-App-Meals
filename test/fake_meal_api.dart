@@ -5,14 +5,11 @@ import 'package:http/testing.dart';
 
 import 'package:meal_recipes/services/meal_api_service.dart';
 
-/// Canned TheMealDB responses, so tests never touch the network.
 class FakeMealApi {
   FakeMealApi({this.failCategories = false});
 
-  /// When true, `categories.php` answers with HTTP 500.
   bool failCategories;
 
-  /// Every requested URL, in order.
   final requests = <Uri>[];
 
   late final MealApiService service = MealApiService(
@@ -112,7 +109,6 @@ class FakeMealApi {
     ingredients: {'Shrimp': '300g', 'Garlic': '3 cloves'},
   );
 
-  /// Matches the "salmon" search but belongs to another category.
   static final salmonPie = _meal(
     id: '200',
     name: 'Salmon Pie',

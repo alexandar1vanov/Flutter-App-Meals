@@ -11,8 +11,6 @@ import 'package:meal_recipes/widgets/random_meal_button.dart';
 import 'package:meal_recipes/widgets/search_field.dart';
 import 'package:meal_recipes/widgets/status_views.dart';
 
-/// All meals of one category in a grid, with a search box that queries
-/// `search.php` and keeps only the meals of this category.
 class MealsScreen extends StatefulWidget {
   const MealsScreen({
     super.key,
@@ -24,7 +22,6 @@ class MealsScreen extends StatefulWidget {
   final MealApiService api;
   final Category category;
 
-  /// How long typing must pause before the search request is sent.
   final Duration searchDebounce;
 
   @override
@@ -37,13 +34,10 @@ class _MealsScreenState extends State<MealsScreen> {
   Timer? _debounce;
   String _query = '';
 
-  /// Results of the last search, or null when the search box is empty.
   List<MealSummary>? _searchResults;
   bool _searching = false;
   Object? _searchError;
 
-  /// Increases with each search, so a slow old response cannot overwrite
-  /// the results of a newer one.
   int _searchId = 0;
 
   @override

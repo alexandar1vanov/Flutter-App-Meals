@@ -1,4 +1,3 @@
-/// A short meal entry (id, name, image), as returned by `filter.php`.
 class MealSummary {
   const MealSummary({
     required this.id,

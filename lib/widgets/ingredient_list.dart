@@ -3,13 +3,11 @@ import 'package:material_ui/material_ui.dart';
 import 'package:meal_recipes/models/ingredient.dart';
 import 'package:meal_recipes/widgets/network_thumbnail.dart';
 
-/// The ingredients of a recipe, each with its small image and measure.
 class IngredientList extends StatelessWidget {
   const IngredientList({super.key, required this.ingredients});
 
   final List<Ingredient> ingredients;
 
-  /// TheMealDB serves a small picture for every ingredient name.
   static String imageUrl(String name) =>
       'https://www.themealdb.com/images/ingredients/'
       '${Uri.encodeComponent(name)}-small.png';

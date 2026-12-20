@@ -11,11 +11,6 @@ import 'package:meal_recipes/widgets/section_card.dart';
 import 'package:meal_recipes/widgets/status_views.dart';
 import 'package:meal_recipes/widgets/youtube_link_card.dart';
 
-/// The full recipe: image, name, ingredients, instructions and YouTube link.
-///
-/// The default constructor loads one meal by id (`lookup.php`);
-/// [MealDetailScreen.random] loads a random "recipe of the day"
-/// (`random.php`) and can load another one.
 class MealDetailScreen extends StatefulWidget {
   const MealDetailScreen({
     super.key,
@@ -30,10 +25,8 @@ class MealDetailScreen extends StatefulWidget {
 
   final MealApiService api;
 
-  /// The meal to load, or null for a random meal.
   final String? mealId;
 
-  /// Name and image known from the grid, shown while the recipe loads.
   final MealSummary? preview;
 
   bool get isRandom => mealId == null;
@@ -99,7 +92,6 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
     );
   }
 
-  /// The loading or error state, under the preview header when one is known.
   Widget _placeholder(Widget child) {
     final preview = widget.preview;
     return CustomScrollView(

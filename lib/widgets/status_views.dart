@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-/// A centered spinner with an optional caption.
 class LoadingView extends StatelessWidget {
   const LoadingView({super.key, this.message = 'Се вчитува...'});
 
@@ -21,7 +20,6 @@ class LoadingView extends StatelessWidget {
   }
 }
 
-/// An error message with a retry button.
 class ErrorView extends StatelessWidget {
   const ErrorView({super.key, required this.message, required this.onRetry});
 
@@ -58,7 +56,6 @@ class ErrorView extends StatelessWidget {
   }
 }
 
-/// A message shown when a list or a search has no results.
 class EmptyView extends StatelessWidget {
   const EmptyView({
     super.key,

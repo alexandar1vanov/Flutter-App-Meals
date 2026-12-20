@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-/// The preparation steps of a recipe as a numbered list.
 class InstructionSteps extends StatelessWidget {
   const InstructionSteps({super.key, required this.steps});
 
